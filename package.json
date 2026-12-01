@@ -133,7 +133,7 @@
         "highlight.js": "11.11.1",
         "html-minifier-terser": "^7.2.0",
         "javascript-obfuscator": "^5.10.1",
-        "minimatch": "11.0.1",
+        "minimatch": "11.0.8",
         "moment": "2.31.0",
         "puppeteer-core": "^24.43.1",
         "rcedit": "^5.0.2",
@@ -179,7 +179,7 @@
             "basic-ftp": "6.2.4",
             "dompurify": "3.4.17",
             "extract-zip": "link:packages/safe-extract-zip",
-            "minimatch": "11.0.1",
+            "minimatch": "11.0.8",
             "moment": "2.31.0",
             "zod": "4.6.7"
         }
